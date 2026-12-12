@@ -8,7 +8,7 @@ Entry for the [make.fun bounty](https://make.fun/bounty/u-azazex-your-dog-s-one-
 
 ## The line (150 characters)
 
-> Two stars. He hides my ball under the cushion he sits on, then asks me where it went. The dropped toast and the 6 a.m. belly rubs keep me coming back.
+> ★★☆☆☆ I have defeated the uniformed assassin at the door 400 days straight. He still carries the assassin's boxes inside. No hazard pay.
 
 Why it fits the judge's brief, in the brief's own order:
 

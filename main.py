@@ -1,7 +1,7 @@
 """Write the one-line dog Yelp review for the make.fun bounty.
 
 Deterministic, standard library only: no network, no files read, no clock.
-Writes exactly one line of 150 characters to <output>/entry.txt with no
+Writes exactly one line of 136 characters to <output>/entry.txt with no
 trailing newline.
 """
 
@@ -9,9 +9,8 @@ import os
 from pathlib import Path
 
 LINE = (
-    "Two stars. He hides my ball under the cushion he sits on, then asks "
-    "me where it went. The dropped toast and the 6 a.m. belly rubs keep me "
-    "coming back."
+    "★★☆☆☆ I have defeated the uniformed assassin at the door 400 days "
+    "straight. He still carries the assassin's boxes inside. No hazard pay."
 )
 
 # The sealed gate accepts 1 to 199 characters. Fail loudly here rather
